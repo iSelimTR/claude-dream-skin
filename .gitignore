@@ -1,0 +1,10 @@
+test-results/
+reference/
+build/
+bin/
+obj/
+*.exe
+*.log
+.vs/
+.env
+.env.*

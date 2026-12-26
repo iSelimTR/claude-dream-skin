@@ -1,0 +1,20 @@
+{
+  "id": "phoebe",
+  "name": "菲比主教",
+  "image": "background.jpg",
+  "accent": "#E8D3A2",
+  "base": "#15110E",
+  "focusX": 0.64,
+  "focusY": 0.30,
+  "targetX": 0.72,
+  "targetY": 0.36,
+  "tuning": {
+    "glass": 24,
+    "brightness": 100,
+    "imageOpacity": 100,
+    "blur": 0,
+    "sidebarOpacity": 62,
+    "chatOpacity": 50,
+    "sidebarWidth": 288
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "aemeath",
+  "name": "爱弥斯 · Aemeath",
+  "image": "background.jpg",
+  "accent": "#F5A7CD",
+  "base": "#9DAABE",
+  "focusX": 0.593,
+  "focusY": 0.384,
+  "targetX": 0.73,
+  "targetY": 0.35,
+  "tuning": {
+    "glass": 23,
+    "brightness": 96,
+    "imageOpacity": 100,
+    "blur": 0,
+    "sidebarOpacity": 76,
+    "chatOpacity": 41,
+    "sidebarWidth": 315
+  }
+}
